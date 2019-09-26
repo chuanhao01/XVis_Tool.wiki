@@ -4,6 +4,6 @@ This section will mainly focus on giving a more high level and general explainat
 
 Here is a more detailed general layout of the code:  
 
-![Detailed layout of the code](content/wiki/guide/detailed_layout.png)  
+![Detailed layout of the code](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/detailed_layout.png)  
 
 In words, the code will initialise all the variables you need and start with some default values, such as which layer is selected. As you move on, and change these variables, such as the selected layer, the activation and heatmap are computed again and shown in the drawer class.
