@@ -15,4 +15,12 @@ To explain further:
 In this project, we have created a few utility classes that together, allow for the visualisation of the CAMs and activations in the layers of a CNN. Using the utility classes in the project, it is possible to apply this visualisation to almost any keras model, given that the model is already trained.  
 
 ## Table of Contents
-
+* [Home](https://github.com/chuanhao01/XVis_Tool/wiki)
+  * [Guiding Principles](https://github.com/chuanhao01/XVis_Tool/wiki/Guiding-Principles)
+  * [Set-up](https://github.com/chuanhao01/XVis_Tool/wiki/Further-setting-up-the-tool-and-adjusting-it)
+* Guide
+  * XAI tool
+  * Drawer
+  * Heatmap
+  * Activation
+* API Reference
