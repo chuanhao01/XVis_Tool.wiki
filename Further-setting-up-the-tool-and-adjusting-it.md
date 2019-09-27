@@ -1,6 +1,6 @@
 # Set-Up
 
-This section covers more on how to adjust the code to allow you run the tool through your own model and images.
+This section covers more on how to adjust the code to allow you to run the tool through your own model and images.
 
 We assume you have followed the `readme.md` instructions on how to get the basic set-up working. If you have not, click [here](https://github.com/chuanhao01/XVis_Tool/blob/master/README.md)  
 
@@ -22,7 +22,7 @@ img_path = 'path_to_img' # Not needed for multi threaded implementation
 target_labels = []
 ```
 
-Thus in total we have around 5-6 variables to change to allow the template code to be working on other models.
+Thus in total, we have around 5-6 variables to change to allow the template code to be working on other models.
 
 These are: 
 ```python
@@ -33,9 +33,9 @@ target_label = ['pred_if_output_is_1', ...] # Optional, can be None
 preprocess_input = def a_function # Optional can also be None
 ```
 
-Note; target_label are the labels your model is trying to predict, with the same order as it predictions. Also you are only required to give the target labels as there is already a wrapper function to help you create the final decoder function used. If that gives you an error, comment out the wrapper function and write your own. It should stored in the decode variable.
+Note: `target_label` is a list of the labels your model is trying to predict, with the same order as its predictions. Also, you are only required to give the target labels as there is already a wrapper function to help you create the final decoder function used. If that gives you an error, comment out the wrapper function and write your own. It should be stored in the `decode` variable.
 
-### Adjusting the Single threaded template
+### Adjusting the Single-threaded template
 
 This will be a guide on how to adjust `single.py` so that it uses your model and test image instead.
 
@@ -89,7 +89,7 @@ Step 1:
 To make it use a custom model to predict, comment out the line that loads in the pre-trained xception model and uncomment the line under to load in your own model. Then add the path to your model in the string.  
 
 Step 2:  
-Then change the img_path to a string that points to where the img you wanted loaded.
+Then change the img_path to a string that points to where the img you want to be loaded.
 
 Step 3:
 Change the target label so that it is a list of your predictions
@@ -98,7 +98,7 @@ Change the target label so that it is a list of your predictions
 Step 4:
 Change the decode function and preprocess_input function if necessary.
 
-### Adjusting the multi threaded template
+### Adjusting the multi-threaded template
 
 This will be a guide on how to adjust `multi.py` so that it uses your model and test image instead.
 
@@ -143,4 +143,4 @@ The steps to take to change this are slightly different, as there is no need for
 
 Things to note:
 1. The code to change is inside a function as this function is running in its own thread. Be careful when declaring variables or importing libraries in this case.
-2. The video/frames are being taken from the webcam, and is default to `cv2.VideoCapture(0)`. If you are using other webcams or would like to do video integration, please look at cv2's documentation.
+2. The video/frames are being taken from the webcam and are default to `cv2.VideoCapture(0)`. If you are using other webcams or would like to do video integration, please look at cv2's documentation.
