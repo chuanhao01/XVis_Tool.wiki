@@ -6,13 +6,15 @@ This file is the class for showing the activations of the intermediate layers in
 ### How does it work?
 The whole basic idea is this: In order to show all the activations of one layer in the CNN, we make a model that can output all the activations of that one layer after receiving the image as input.
 
-Below illustrates the model to output the activations. For example, if the intermediate layer selected was Conv Layer 2,
+Below illustrates the model to output the activations. 
+For example, if the intermediate layer selected was Conv Layer 2,
 
-**INSERT IMAGE OF CNN**
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/CNN_Image.png)
 
 then the model would be of this architecture.
 
-**INSERT IMAGE OF ACTIVATION MODEL**
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/Activation_Model_Image.png)
+
 
 Let's go through the code. What we need to get the activations of one intermediate layer are:
 * The image you want to model to predict (needs to be preprocessed)
@@ -160,8 +162,9 @@ plt.title(desired_layer)
 plt.grid(False)
 plt.imshow(grid, aspect='auto', cmap='viridis')
 ```
-The following output should look something like this: 
-**PUT THE ACTIVATIONS OF DIGIT 7 block1conv1 HERE**
+The following output should look something like this:
+
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/ACTIVATIONS%20OF%20DIGIT%207%20block1conv1.png)
 
 Congratulations! We now have successfully visualised all the activations of one intermediate layer in a CNN!
 
@@ -169,26 +172,28 @@ Congratulations! We now have successfully visualised all the activations of one 
 Every image has its own different features that allow us, humans to distinguish and classify one image from another.
 For example, lets take the MNIST dataset of handwritten digits.
 You would probably recognise the number 8 as a oval above and with another oval below. 
-**INSERT THE FEATURES OF DIGIT 8 PICTURE HERE** 
+
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/Digit_8_features.png)
 
 As for the number 7, you might recognise a 7 when you see a horizontal line with a diagonal line attached to the right end of the horizontal line.
-**INSERT THE FEATURES OF DIGIT 7 PICTURE HERE**
+
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/Digit_7_features.png)
 
 By visualising the activations of the intermediate layers in a CNN, we are able to pry open and see what features the CNN is extracting from the image when classifying images. From there, we, humans can deduce how the CNN came to its decision for classifying a certain image. In order to demonstrate this, let's take a look at the activations from the VGG16 architecture CNN trained for the classification of MNIST dataset. Below shows what the activations look like for the first few layers when the CNN classifies the digit 8:
 
-**PUT THE ACTIVATIONS FOR block1_conv1 for digit 8**
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/block1_conv1.png)
 
-**PUT THE ACTIVATIONS FOR block1_conv2 for digit 8**
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/block1_conv2.png)
 
-**PUT THE ACTIVATIONS FOR block2_conv1 for digit 8**
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/block2_conv1.png)
 
 From the activations above, we can see that the CNN is looking at the low level features of the digits, such as the small edges of the digits. 
 
 Now let's see what the activations look like for the later/deeper layers in the CNN:
 
-**PUT THE ACTIVATIONS FOR block3_conv1 for digit 8**
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/block3_conv1.png)
 
-**PUT THE ACTIVATIONS FOR block3_conv2 for digit 8**
+![alt text](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/block3_conv2.png)
 
 From the activations above, we can see that now the CNN is extracting features that are a lot more complex, such as the 
 different parts/components of the digits, like the ovals, horizontal lines, vertical lines, etc.
