@@ -18,9 +18,9 @@ In this project, we have created a few utility classes that together, allow for 
 * [Home](https://github.com/chuanhao01/XVis_Tool/wiki)
   * [Guiding Principles](https://github.com/chuanhao01/XVis_Tool/wiki/Guiding-Principles)
   * [Set-up](https://github.com/chuanhao01/XVis_Tool/wiki/Further-setting-up-the-tool-and-adjusting-it)
-* Guide
-  * XAI tool
-  * Drawer
-  * Heatmap
+* [Guide](https://github.com/chuanhao01/XVis_Tool/wiki/Guide-Into)
+  * [XVis Tool](https://github.com/chuanhao01/XVis_Tool/wiki/XVis-Tool-Guide)
+  * [Drawer](https://github.com/chuanhao01/XVis_Tool/wiki/Drawer-Guide)
+  * [Heatmap](https://github.com/chuanhao01/XVis_Tool/wiki/XAI-Heatmap-Guide)
   * Activation
-* API Reference
+
