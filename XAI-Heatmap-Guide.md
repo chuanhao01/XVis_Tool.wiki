@@ -26,15 +26,15 @@ And that's it for using this class to generate a heatmap.
 
 The theory for this might be a complex so I will be splitting this into 2 parts, *how do I get a heatmap* and *what the code is trying to do*.  
 
-**How do i get a heatmap**
+**How do I get a heatmap**
 
 Firstly, let us look at a convolutional network architecture, using VGG19 as an example. 
 
-![Picture of VGG19's arcitechture](../wiki/guide/VGG19_Arc.jpeg)
+![Picture of VGG19's arcitechture](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/VGG19_Arc.jpeg)
 
-As the image is passed through the network, it will eventually get to the final dense softmax layer, when the model will make its prediction. An example how that might look like is given below.  
+As the image is passed through the network, it will eventually get to the final dense softmax layer, when the model will make its prediction. An example of how that might look like is given below.  
 
-![Exmaple of how softmax activation looks like](../wiki/guide/softmax_connection.png)
+![Exmaple of how softmax activation looks like](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/softmax_connection.png)
 
 As you can see, the dense layer before is fully connected to the softmax layer, and the softmax layer has multiple outputs.  
 
@@ -46,7 +46,7 @@ To answer this question we could get a heatmap of how much every region of the m
 
 To break it down, we first see what the model predicted. Then we can trace back to the tensor in the dense layer that contributed the most to that prediction. As seen in the graphic below:  
 
-![Softmax explained](../wiki/guide/Softmax_explain.png)  
+![Softmax explained](https://github.com/chuanhao01/XVis_Tool/blob/master/content/wiki/guide/Softmax_explain.png)  
 
 With this, we can then take any conv. layer in the CNN and calculate how much each region of each filter in the layer contributed to the final prediction.  
 
@@ -57,7 +57,7 @@ Then taking the mean of all filters in the layer, and scaling the outputs based 
 
 In this part we will be going into the details of the code, using the above explanation as a foundation.
 
-I will be linking a notebook I made that goes through more of the process in a notebook fashion [here](asadf).  
+I will be linking a notebook I made that goes through more of the process in a notebook fashion [here](https://github.com/chuanhao01/XVis_Tool/blob/master/old_files/XA_heatmap_explain.ipynb).  
 
 At a glance: 
 ```python
