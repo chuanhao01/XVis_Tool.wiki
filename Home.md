@@ -22,5 +22,5 @@ In this project, we have created a few utility classes that together, allow for 
   * [XVis Tool](https://github.com/chuanhao01/XVis_Tool/wiki/XVis-Tool-Guide)
   * [Drawer](https://github.com/chuanhao01/XVis_Tool/wiki/Drawer-Guide)
   * [Heatmap](https://github.com/chuanhao01/XVis_Tool/wiki/XAI-Heatmap-Guide)
-  * Activation
+  * [Activation](https://github.com/chuanhao01/XVis_Tool/wiki/XAI-Activation-Guide)
 
